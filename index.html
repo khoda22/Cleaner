@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Limpiador de Texto</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="header">
+        <div>
+          <h1>🧹 Limpiador de Texto</h1>
+          <p class="subtitle">Limpia líneas de texto rápidamente</p>
+        </div>
+
+        <label class="switch">
+          <input
+            type="checkbox"
+            onclick="document.body.classList.toggle('cute')"
+          />
+
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <h1>🧹 Limpiador de Texto</h1>
+      <p class="descripcion">
+        Ingresa un texto principal y elimina automáticamente las líneas que
+        desees.
+      </p>
+
+      <div class="panel">
+        <div class="campo">
+          <label>Texto principal</label>
+          <textarea
+            id="input_texto"
+            placeholder="Pega aquí tu texto principal..."
+          >
+          </textarea>
+        </div>
+
+        <div class="campo">
+          <label>Líneas a quitar</label>
+          <textarea
+            id="input_quitar"
+            placeholder="Escribe las líneas que deseas eliminar (una por línea)..."
+          >
+          </textarea>
+        </div>
+      </div>
+
+      <button onclick="limpiarTexto()">✨ Limpiar texto</button>
+
+      <div class="resultado">
+        <label>Texto limpio</label>
+
+        <textarea
+          id="output_limpio"
+          readonly
+          placeholder="Aquí aparecerá el resultado..."
+        >
+        </textarea>
+      </div>
+
+      <button class="copiar" onclick="copiarTexto()">
+        📋 Copiar resultado
+      </button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,537 @@
+/* =========================
+   VARIABLES DE TEMA
+========================= */
+
+:root {
+
+    --bg:
+    #0f1117;
+
+    --card:
+    #171a23;
+
+    --textarea:
+    #10131a;
+
+    --text:
+    #f4f4f5;
+
+    --secondary:
+    #a1a1aa;
+
+    --border:
+    #303442;
+
+    --primary:
+    #8b5cf6;
+
+    --primary-hover:
+    #7c3aed;
+
+    --shadow:
+    rgba(0,0,0,.5);
+}
+
+
+
+body.cute {
+
+    --bg:
+    #fff0f7;
+
+    --card:
+    #ffffff;
+
+    --textarea:
+    #fff7fb;
+
+    --text:
+    #4a2435;
+
+    --secondary:
+    #9d7185;
+
+    --border:
+    #f3bfd7;
+
+    --primary:
+    #ff69b4;
+
+    --primary-hover:
+    #ff4da6;
+
+    --shadow:
+    rgba(255,105,180,.25);
+
+}
+
+
+
+/* =========================
+   GENERAL
+========================= */
+
+
+* {
+
+    box-sizing:border-box;
+
+}
+
+
+
+body {
+
+    margin:0;
+
+    min-height:100vh;
+
+    font-family:
+    "Segoe UI",
+    Arial,
+    sans-serif;
+
+
+    background:
+    var(--bg);
+
+
+    color:
+    var(--text);
+
+
+    display:flex;
+
+    justify-content:center;
+
+    padding:40px;
+
+
+    transition:
+    .4s;
+
+}
+
+
+
+
+.container {
+
+
+    width:100%;
+
+    max-width:900px;
+
+
+}
+
+
+
+/* =========================
+   HEADER
+========================= */
+
+
+.header {
+
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+
+    margin-bottom:30px;
+
+
+}
+
+
+
+h1 {
+
+
+    font-size:32px;
+
+    margin:0;
+
+
+}
+
+
+
+.subtitle {
+
+
+    color:
+    var(--secondary);
+
+
+}
+
+
+
+/* =========================
+   SWITCH
+========================= */
+
+
+.switch {
+
+
+    position:relative;
+
+    width:60px;
+
+    height:30px;
+
+
+}
+
+
+
+.switch input {
+
+
+    display:none;
+
+}
+
+
+
+.slider {
+
+
+    position:absolute;
+
+    inset:0;
+
+
+    background:#333;
+
+
+    border-radius:30px;
+
+
+    cursor:pointer;
+
+
+    transition:.3s;
+
+
+}
+
+
+
+.slider:before {
+
+
+    content:"🌙";
+
+
+    position:absolute;
+
+
+    width:26px;
+
+    height:26px;
+
+
+    left:2px;
+
+    top:2px;
+
+
+    background:white;
+
+
+    border-radius:50%;
+
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+
+    font-size:14px;
+
+
+    transition:.3s;
+
+}
+
+
+
+input:checked + .slider {
+
+
+    background:#ff69b4;
+
+}
+
+
+
+input:checked + .slider:before {
+
+
+    transform:translateX(30px);
+
+    content:"🌸";
+
+
+}
+
+
+
+/* =========================
+   TARJETAS
+========================= */
+
+
+.card {
+
+
+    background:
+    var(--card);
+
+
+    border:
+    1px solid var(--border);
+
+
+    border-radius:20px;
+
+
+    padding:25px;
+
+
+    margin-bottom:25px;
+
+
+    box-shadow:
+    0 15px 40px var(--shadow);
+
+
+    transition:.3s;
+
+
+}
+
+
+
+.card:hover {
+
+
+    transform:
+    translateY(-3px);
+
+
+}
+
+
+
+.card-title {
+
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+
+    font-size:18px;
+
+    font-weight:700;
+
+
+    margin-bottom:15px;
+
+
+}
+
+
+
+
+textarea {
+
+
+    width:100%;
+
+
+    height:220px;
+
+
+    resize:vertical;
+
+
+    padding:18px;
+
+
+    border-radius:15px;
+
+
+    border:
+
+    1px solid var(--border);
+
+
+    background:
+
+    var(--textarea);
+
+
+    color:
+
+    var(--text);
+
+
+    font-family:
+
+    Consolas,
+    monospace;
+
+
+    font-size:14px;
+
+
+    line-height:1.5;
+
+
+    transition:.3s;
+
+
+}
+
+
+
+
+textarea:focus {
+
+
+    outline:none;
+
+
+    border-color:
+
+    var(--primary);
+
+
+    box-shadow:
+
+    0 0 15px
+
+    color-mix(
+        in srgb,
+        var(--primary),
+        transparent 70%
+    );
+
+
+}
+
+
+
+
+textarea::placeholder {
+
+
+    color:
+
+    var(--secondary);
+
+
+}
+
+
+
+/* =========================
+   BOTONES
+========================= */
+
+
+button {
+
+
+    width:100%;
+
+
+    padding:16px;
+
+
+    border:none;
+
+
+    border-radius:15px;
+
+
+    background:
+
+    var(--primary);
+
+
+    color:white;
+
+
+    font-size:16px;
+
+
+    font-weight:600;
+
+
+    cursor:pointer;
+
+
+    margin-bottom:25px;
+
+
+    transition:.3s;
+
+
+}
+
+
+
+button:hover {
+
+
+    background:
+
+    var(--primary-hover);
+
+
+    transform:
+
+    translateY(-2px);
+
+
+}
+
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+
+@media(max-width:600px){
+
+
+    body {
+
+        padding:20px;
+
+    }
+
+
+    h1 {
+
+        font-size:24px;
+
+    }
+
+
+}
